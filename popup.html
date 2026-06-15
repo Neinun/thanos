@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 250px;
+      padding: 20px;
+      text-align: center;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #1a1a1a;
+      color: #ffffff;
+      margin: 0;
+    }
+    
+    h2 {
+      margin-top: 0;
+      color: #e0b0ff;
+      font-weight: 600;
+    }
+
+    p {
+      font-size: 14px;
+      color: #aaaaaa;
+      margin-bottom: 20px;
+    }
+
+    #snap-btn {
+      background-color: #800080;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 8px;
+      transition: background-color 0.3s, transform 0.1s;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+      width: 100%;
+    }
+
+    #snap-btn:hover {
+      background-color: #9932CC;
+    }
+
+    #snap-btn:active {
+      transform: scale(0.95);
+    }
+  </style>
+</head>
+<body>
+  <h2>Thanos Snap</h2>
+  <p>Perfectly balanced.</p>
+  <button id="snap-btn">Snap</button>
+  <script src="popup.js"></script>
+</body>
+</html>
